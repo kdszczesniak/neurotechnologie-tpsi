@@ -1,0 +1,9 @@
+{
+  "technologie": [
+    { "id": 1, "nazwa": "EEG-BCI", "kategoria": "bci", "opis": "Interfejs oparty na elektrodach na skórze głowy." },
+    { "id": 2, "nazwa": "Matryce wewnątrzkorowe", "kategoria": "bci", "opis": "Elektrody wszczepiane w mózg." },
+    { "id": 3, "nazwa": "Neurofeedback EEG", "kategoria": "neurofeedback", "opis": "Użytkownik widzi własną aktywność mózgu i uczy się ją regulować." },
+    { "id": 4, "nazwa": "TMS", "kategoria": "stymulacja", "opis": "Stymulacja mózgu polem magnetycznym." },
+    { "id": 5, "nazwa": "DBS", "kategoria": "stymulacja", "opis": "Głęboka stymulacja mózgu przez wszczepione elektrody." }
+  ]
+}

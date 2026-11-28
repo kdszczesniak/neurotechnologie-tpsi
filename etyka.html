@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Etyka – Neurotechnologie</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Neurotechnologie: interaktywny przewodnik</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="bci.html">Interfejsy mózg-komputer</a></li>
+        <li><a href="neurofeedback.html">Neurofeedback</a></li>
+        <li><a href="stymulacja.html">Stymulacja mózgu</a></li>
+        <li><a href="etyka.html">Etyka</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Etyka neurotechnologii</h2>
+    <p> - ochrona danych neuronalnych <br> - etyka badań naukowych <br> - kwestie konsumenckie i handlowe <br> - bezpieczeństwo <br> -UNESCO</p>
+
+    <h2>Ankieta: Twoje stanowisko</h2>
+    <form id="ankieta">
+      <label for="imie">Imię</label>
+      <input type="text" id="imie" name="imie" required>
+      <span class="blad" id="imie-blad"></span>
+
+      <label for="email">Adres e-mail</label>
+      <input type="email" id="email" name="email" required>
+      <span class="blad" id="email-blad"></span>
+
+      <fieldset>
+        <legend>Czy dane z mózgu powinny mieć szczególną ochronę prawną?</legend>
+        <label><input type="radio" name="stanowisko" value="tak" required> Tak</label>
+        <label><input type="radio" name="stanowisko" value="nie"> Nie</label>
+      </fieldset>
+
+      <label for="komentarz">Komentarz (opcjonalnie)</label>
+      <textarea id="komentarz" name="komentarz" rows="3"></textarea>
+
+      <button type="submit">Wyślij</button>
+    </form>
+
+    <h3>Zebrane dane</h3>
+    <pre id="wynik"></pre>
+  </main>
+
+  <footer>
+    <p>Projekt na przedmiot TPSI, Politechnika Gdańska, 2026/2027</p>
+  </footer>
+  <script src="js/formularz.js"></script>
+</body>
+</html>

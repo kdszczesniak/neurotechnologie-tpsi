@@ -1,0 +1,105 @@
+/* style.css – wygląd wszystkich stron */
+
+body {
+  font-family: Arial, sans-serif;   /* rodzaj czcionki */
+  background-color: #f4f7f9;        /* kolor tła strony */
+  color: #1d2b3a;                   /* kolor tekstu */
+  margin: 0;                        /* usuwa domyślny odstęp wokół strony */
+}
+
+/* Górny pasek ze stroną i menu */
+header {
+  background-color: #0f2a43;
+  color: white;
+  padding: 15px;
+}
+
+/* Menu: elementy listy ustawiamy w jednym rzędzie (flexbox) */
+nav ul {
+  display: flex;
+  flex-wrap: wrap;          /* na wąskim ekranie linki przechodzą do nowej linii */
+  gap: 20px;
+  list-style: none;         /* usuwa kropki z listy */
+  padding: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;    /* usuwa podkreślenie */
+}
+nav a:hover {
+  text-decoration: underline;   /* podkreślenie po najechaniu myszką */
+}
+
+/* Główna treść – wyśrodkowana, o ograniczonej szerokości */
+main {
+  max-width: 800px;
+  margin: 20px auto;        /* auto = wyśrodkowanie w poziomie */
+  padding: 0 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #cccccc;
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;        /* łączy obramowania komórek */
+}
+th {
+  background-color: #0f2a43;        /* kolor nagłówków tabeli */
+  color: white;
+  text-align: left;
+}
+th, td {
+  padding: 10px;
+  border: 1px solid #cccccc;
+}
+tr:nth-child(even) {
+  background-color: #e8eef2;        /* co drugi wiersz jaśniejszy */
+}
+
+/* Formularz */
+form {
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+label {
+  display: block;           /* podpis w osobnej linii nad polem */
+  margin-top: 15px;
+  font-weight: bold;
+}
+input[type="text"], input[type="email"], textarea {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;   /* szerokość 100% wlicza też padding */
+}
+fieldset label {
+  font-weight: normal;
+}
+button {
+  background-color: #0b6f78;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;          /* kursor "rączka" */
+}
+button:hover {
+  background-color: #08545b;
+}
+
+/* Komunikat błędu pod polem */
+.blad {
+  color: #b00020;           /* czerwony */
+}
+
+/* Na telefonie (ekran węższy niż 600 px) zmniejszamy odstępy */
+@media (max-width: 600px) {
+  main { margin: 10px auto; }
+  th, td { padding: 6px; }
+}

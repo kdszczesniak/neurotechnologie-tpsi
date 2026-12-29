@@ -22,7 +22,6 @@ fetch('data/technologie.json')
       if (kategoria && t.kategoria !== kategoria) {
         return;
       }
-      const wiersz = document.createElement('tr');   // nowy wiersz
 
       const komorka1 = document.createElement('td'); // nowa komórka
       komorka1.textContent = t.nazwa;                // wpisujemy nazwę

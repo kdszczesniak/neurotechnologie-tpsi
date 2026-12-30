@@ -32,9 +32,10 @@ nav a:hover {
 
 /* Główna treść – wyśrodkowana, o ograniczonej szerokości */
 main {
-  max-width: 800px;
+  max-width: 1000px;
   margin: 20px auto;        /* auto = wyśrodkowanie w poziomie */
   padding: 0 15px;
+  font-size: 18px;
 }
 
 footer {
@@ -102,4 +103,11 @@ button:hover {
 @media (max-width: 600px) {
   main { margin: 10px auto; }
   th, td { padding: 6px; }
+}
+
+img {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
 }

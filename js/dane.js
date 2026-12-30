@@ -1,41 +1,36 @@
-// dane.js – wczytuje plik technologie.json i wstawia dane do tabeli.
-// Uwaga: fetch działa tylko przez serwer (Live Server lub XAMPP), nie po otwarciu pliku z dysku.
-
-// 1. Znajdujemy na stronie tabelę i miejsce na komunikat
 const tabela = document.getElementById('tabela');
 const komunikat = document.getElementById('komunikat');
+const kategoria = tabela.dataset.kategoria; 
 
-// 2. Sprawdzamy, czy tabela ma ograniczenie do jednej kategorii (atrybut data-kategoria w HTML)
-const kategoria = tabela.dataset.kategoria;   // np. "bci"; puste = pokaż wszystko
+async function wczytajDane() {
+  try {
+    const odpowiedz = await fetch('data/technologie.json');
+    const dane = await odpowiedz.json();
 
-// 3. Pobieramy plik JSON
-fetch('data/technologie.json')
-  .then(function (odpowiedz) {
-    return odpowiedz.json();            // zamiana tekstu z pliku na obiekt JavaScript
-  })
-  .then(function (dane) {
-    const lista = dane.technologie;     // tablica z technologiami
-
-    // 4. Dla każdej technologii dodajemy wiersz do tabeli
-    lista.forEach(function (t) {
-      // pomijamy technologie z innej kategorii niż ta, o którą prosi strona
+    dane.technologie.forEach(function (t) {
       if (kategoria && t.kategoria !== kategoria) {
         return;
       }
 
-      const komorka1 = document.createElement('td'); // nowa komórka
-      komorka1.textContent = t.nazwa;                // wpisujemy nazwę
+      const wiersz = document.createElement('tr');
+      const komorka1 = document.createElement('td');
       const komorka2 = document.createElement('td');
+      const link = document.createElement('a');
+      link.textContent = t.nazwa;
+      link.href = t.kategoria + '.html#tech-' + t.id;
+
+      komorka1.appendChild(link);
       komorka2.textContent = t.opis;
 
-      wiersz.appendChild(komorka1);                  // komórki do wiersza
+      wiersz.appendChild(komorka1);
       wiersz.appendChild(komorka2);
-      tabela.querySelector('tbody').appendChild(wiersz);  // wiersz do tabeli
+      tabela.querySelector('tbody').appendChild(wiersz);
     });
 
-    komunikat.textContent = '';                      // czyścimy napis "Ładowanie"
-  })
-  .catch(function () {
-    // jeśli coś poszło nie tak, pokazujemy komunikat zamiast pustej strony
+    komunikat.textContent = '';
+  } catch (blad) {
     komunikat.textContent = 'Nie udało się wczytać danych. Uruchom stronę przez Live Server.';
-  });
+  }
+}
+
+wczytajDane();

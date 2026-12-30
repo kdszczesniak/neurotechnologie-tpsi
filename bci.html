@@ -1,9 +1,10 @@
+
 <!DOCTYPE html>
 <html lang="pl">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Interfejsy mózg-komputer – Neurotechnologie</title>
+  <title>Interfejsy mózg-komputer - Neurotechnologie</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -21,21 +22,171 @@
   </header>
 
   <main>
-    <h2>Interfejsy mózg-komputer (BCI)</h2>
-    <p>TODO: czym jest BCI i jak działa.</p>
+    <h1>Interfejsy mózg-komputer (BCI)</h1>
+    <img src="pexels-kos-chiropractic-integrative-health-716706805-19034027.jpg" width="600" height="400">
+    <p><strong>Interfejs mózg-komputer (BCI, ang. Brain-Computer Interface)</strong> to system umożliwiający bezpośrednią 
+      komunikację między mózgiem a urządzeniem zewnętrznym (np. komputerem, protezą czy wózkiem inwalidzkim) z 
+      pominięciem tradycyjnych dróg nerwowo-mięśniowych. Oznacza to, że użytkownik może sterować technologią wyłącznie za pomocą 
+      swojej aktywności myślowej.</p>
+    <h3>Działanie BCI</h3>
+    <p>Proces działania BCI składa się z czterech głównych etapów: </p>
+    <ul>
+      <li><strong> Aktywizacja sygnału</strong> - Czujniki (elektrody) rejestrują słabe impulsy elektryczne generowane przez neurony podczas myślenia lub koncentracji.</li>
+      <li><strong>Przetwarzanie wstępne</strong> - Sygnał jest wzmacniany i oczyszczany z zakłóceń (np. ruchu mięśni twarzy czy mrugania). </li>
+      <li><strong>Analiza i dekodowanie</strong> - Algorytmy (często wspierane przez sztuczną inteligencję) rozpoznają wzorce w falach mózgowych i tłumaczą
+         je na konkretne komendy</li>
+      <li><strong> Wykonanie akcji</strong> - Komputer realizuje polecenie - np. przesuwa kursor na ekranie, wpisuje literę lub uruchamia ruch bionicznej ręki.</li>
+    </ul>
+
     <p id="komunikat">Ładowanie danych…</p>
     <table id="tabela" data-kategoria="bci">
-      <caption>Rodzaje BCI</caption>
+      <caption><strong>Rodzaje BCI</strong></caption>
       <thead>
         <tr><th>Nazwa</th><th>Opis</th></tr>
       </thead>
       <tbody></tbody>
     </table>
-    <h3>Zastosowania</h3>
-    <ul>
-      <li>TODO</li>
-      <li>TODO</li>
-    </ul>
+  
+    <h3 id="tech-1">EEG-BCI (Elektroencefalografia)</h3>
+    <p>Jest to metoda nieinwazyjna. Elektrody umieszcza się na powierzchni skóry głowy (często w formie specjalnego czepka lub opaski).<br>
+   EEG mierzy zbiorczą aktywność elektryczną milionów neuronów przez czaszkę. Sygnał jest przez to nieco osłabiony i podatny na szumy z otoczenia, 
+   ale całkowicie bezpieczny dla użytkownika. <br>
+   Aby zrozumieć intencje użytkownika, systemy EEG-BCI wykorzystują kilka głównych zjawisk fizjologicznych:</p>
+   <ul> 
+    <li> <strong>Fala P300</strong> - To automatyczna reakcja mózgu pojawiająca się około 300 milisekund po zauważeniu bodźca,
+       na który użytkownik czeka. Wykorzystuje się ją w tzw. spellerach - na ekranie migają kolejne litery, a gdy mignie ta, 
+       o której myśli pacjent, system wykrywa pik w zapisie EEG i wpisuje ją.</li>
+    <li><strong>Wyobrażenia ruchowe (Motor Imagery, MI)</strong> - Kiedy człowiek tylko wyobraża sobie, że rusza np. lewą ręką 
+      (nawet jeśli jest sparaliżowany), w jego korze ruchowej zachodzą te same zmiany fal mózgowych (tzw. rytmy mu i beta), 
+      co podczas prawdziwego ruchu. Algorytm uczy się to rozpoznawać, co pozwala np. sterować wózkiem inwalidzkim</li>
+    <li><strong>SSVEP (Steady-State Visually Evoked Potentials)</strong> - Jeśli użytkownik patrzy na obiekt migający z określoną częstotliwością 
+      (np. 12 Hz), w jego korze wzrokowej pojawia się sygnał o dokładnie takiej samej częstotliwości. 
+      Dzięki temu można stworzyć menu z przyciskami migającymi w różnym tempie i wybierać je samym wzrokiem. </li>
+   </ul>
+   <h4>Główne wyzwania i ograniczenia związane z EEG</h4>
+   <p>Konieczność przejścia sygnału przez skórę, grubą kość czaszki, płyn mózgowo rdzeniowy oraz opony mózgowe, skutkuje 
+    w niskiej rozdzielczości przestrzennej. </p>
+    <p></p>
+    <p>Kolejnym utrudnieniem przy badaniach EEG są wszechobecne zakłócenia, wynikające z pracy urządzeń 
+    znajdujących się w pobliżu, a nawet mrugania, czy zaciskania szczęki przez pacjenta, generujące silniejsze impulsy
+    niż sam mózg, co wymaga zaawansowanego filtrowania. </p>
+    <p></p>
+    <p> Zarazem długi czas przygotowania w przypadku tradycyjnych "mokrych" elektrod stanowi ograniczenie. Wymagają one 
+      nałożenia żelu przewodzącego, żeby poprawić styk ze skórą, i mycia głowy po badaniu. Nowoczesne systemy używają
+      coraz częściej elektrod "suchych", które są wygodniejsze, ale nieco mniej dokładne. </p>
+    <h4>Zalety EGG-BCI</h4>
+    <p>Największym atutem tej metody jest jej brak inwazyjności i całkowite bezpieczeństwo.
+      Użytkownik nie musi przechodzić żadnej operacji ani brać leków przeciwzapalnych. 
+      W razie potrzeby urządzenie można po prostu zdjąć z głowy jak zwykłe słuchawki czy czapkę. <br>
+      Co za tym idzie jest również mobilność - nowoczesne systemy są lekkie, bezprzewodowe (działają na Bluetooth) i nie ograniczają ruchów. 
+      Pacjent może z nich korzystać we własnym domu, a nie tylko przypięty do wielkiej aparatury w klinice
+    również  </p>
+    <p></p>
+    <p>EEG charakteryzuje się szybkością wdrożenia, w porównianiu z matrycami wewnątrz korowymi,które wymagają długiej rekonwalescencji,
+       z EEG można zacząć pracować niemal od razu po założeniu elektrod i krótkiej kalibracji oprogramowania.<br>
+      Przekłada się to na wszechstronność w codziennym życiu.<br>
+    wietnie sprawdza się nie tylko w medycynie (np. neurofeedback w terapii ADHD czy rehabilitacja po udarach), 
+    ale też w zupełnie zdrowej populacji - np. do monitorowania zmęczenia kierowców, wspomagania medytacji 
+    czy sterowania prostymi aplikacjami.</p>
+    <p></p>
+    <p>Zaletą, która umożliwiła rozpowszechnienie EGG, jest jego wzglęnie niski koszt.Proste zestawy EEG można kupić już za kilkaset (250-400zł) do kilku tysięcy złotych.
+       Dzięki temu technologia ta nie jest zarezerwowana wyłącznie dla laboratoriów i szpitali,ale jest również dostępna dla zwykłego pacjenta.</p>
+    <h4>Zastosowania</h4>
+    <p>Technologia interfejsów mózg-komputer znajduje dziś zastosowanie przede wszystkim w medycynie oraz rehabilitacji, 
+      gdzie realnie zmienia życie osób z niepełnosprawnościami. W przypadku interfejsów nieinwazyjnych, takich jak EEG-BCI, 
+      największą rolę odgrywają systemy wspomagające komunikację dla osób sparaliżowanych lub z zespołem zamknięcia.
+      Dzięki specjalnym programom (tzw. spellerom) pacjenci mogą wybierać litery i tworzyć zdania wyłącznie za pomocą koncentracji, 
+      bez wykonywania jakiegokolwiek ruchu. Technologia ta jest również powszechnie wykorzystywana w rehabilitacji po udarach mózgu -
+      pomaga pacjentom na nowo uczyć się kontroli nad mięśniami, ponieważ sam proces wyobrażania sobie ruchu aktywuje odpowiednie obszary mózgu 
+      i pobudza neuroplastyczność. Coraz częściej opaski EEG trafiają także poza szpitale, wspierając treningi koncentracji (neurofeedback),
+     monitorowanie jakości snu i zmęczenia kierowców, a także służąc jako nietypowe kontrolery w grach komputerowych czy prostych systemach 
+      inteligentnego domu.</p>
+    
+    <h3 id="tech-2">Matryce wewnątrzkorowe (Intracortial Arrays)</h3>
+    <p>Jest to metoda inwazyjna. Wymaga zabiegu neurochirurgicznego, podczas którego mikroelektrody (np. w formie maleńkiej płytki z igiełkami) 
+      są wszczepiane bezpośrednio w tkankę kory mózgowej. Elektrody znajdują się tuż obok pojedynczych neuronów lub małych ich grup. 
+      Dzięki temu odbierają niezwykle czysty, precyzyjny i szybki sygnał bez tłumienia przez czaszkę. <br> Jest to najbardziej zaawansowana technologicznie
+    grupa interfejsów.</p>
+    <p></p>
+    <p>Najbardziej znanym klasycznym przykładem jest tzw. macierz z Utah (Utah Array) - maleńka krzemowa płytka (ok. 4x4 mm) wyposażona w 96 lub 100 mikroskopijnych 
+      igiełek o długości ok. 1-1,5 mm. Wszczepia się ją np. w korę ruchową odpowiedzialną za ruchy dłoni. Nowocześniejsze podejścia 
+      (np. implanty elastyczne, takie jak rozwijane przez firmę Neuralink) wykorzystują jeszcze cieńsze, giętkie nici z tysiącami elektrod, 
+      które lepiej dopasowują się do naturalnych ruchów tkanki mózgowej. Dzięki temu, że końcówki elektrod stykają się bezpośrednio z 
+      przestrzenią wokół pojedynczych neuronów, rejestrują tzw. potencjały czynnościowe (spiki). Pozwala to na niezwykle szybkie i płynne 
+      sterowanie - użytkownik potrafi nie tylko przesuwać kursor w 2D, ale wykonywać skomplikowane ruchy robotyczną ręką w wielu osiach naraz, 
+      chwytać delikatne przedmioty, a nawet pisać z prędkością kilkudziesięciu słów na minutę.</p>
+    <p></p>
+    <p>Matryce wewnątrzkorowe nie muszą tylko odczytywać danych. Mogą również wysyłać mikroskopijne impulsy elektryczne z powrotem do kory czuciowej mózgu. 
+       Jeśli bioniczna dłoń ma wbudowane czujniki nacisku na opuszkach palców, przekazuje te dane do implantu, a pacjent faktycznie czuje, 
+       czy trzymany przedmiot jest twardy, miękki czy gładki.</p>
+
+    <h4>Główne wyzwania i ryzyka związane z matrycami wewnątrzkorowymi </h4>
+    <p>Każda operacja otwarcia czaszki, związana jest z ryzykiem infekcji, krwawieniem lub uszkodzeniem tkanki. Jednocześnie jest to zabieg, który
+      wymaga powtórzenia po paru latach, a czasem nawet miesiącach. Jest to skutek bliznowacenia, gdyż mózg traktuje sztywny implant jak ciało obce.
+      Z czasem wokół elektrod narasta tzw. blizna glejowa, która działa jak izolator i stopniowo pogarsza jakość odbieranego sygnału.</p>
+    <p></p>
+    <p>Problem może też stanowić cena. Choć sam implant kosztuje kilkanaście-kilkadziesiąt tysięcy dolarów, to po doliczeniu operacji neurochirurgicznej,
+       opieki medycznej i rehabilitacji łączny koszt sięga od 100 do 500 tys. dolarów (ok. 400 tys. - 2 mln zł). Z tego względu technologia 
+       ta jest na razie dostępna niemal wyłącznie w ramach badań klinicznych, choć rozwój robotyki chirurgicznej może w przyszłości znacząco obniżyć tę cenę</p>
+    <h4>Zalety matryc wewnątrzkorowych</h4>
+    <p>Jedną z największych zalet matryc wewnątrzkorowych jest ich precyzja i rozdzielczość sygnału. Ponieważ elektrody stykają się bezpośrednio z neuronami, 
+      sygnał nie jest zniekształcany przez czaszkę ani skórę. System potrafi odróżnić intencje z dokładnością do pojedynczych ruchów palców czy subtelnych zmian kierunku.<br>
+    Wiąże się z tym błyskawiczna reakcja matrycy - przetwarzanie sygnału odbywa się niemal w czasie rzeczywistym. Użytkownik ma poczucie, 
+    że proteza lub kursor na ekranie jest naturalnym przedłużeniem jego własnego ciała, co drastycznie zmniejsza frustrację podczas obsługi. </p>
+    <p></p>
+    <p>Atutem dającym tej metodzie przewagę nad innymi technikami jest możliwość przywracania zmysłów (dwukierunkowość).<br>
+      Implanty potrafią nie tylko czytać z mózgu, ale też wysyłać do niego sygnały. Dzięki temu osoba z protezą może odczuwać dotyk, nacisk, 
+      a nawet temperaturę, a w przyszłości - odzyskać część wzroku lub słuchu.</p>
+    <p></p>
+    <p>Matryce wewnątrzkorowe gwarantują niezawodność w trudnych warunkach.Ponieważ czujniki znajdują się wewnątrz czaszki, nie przeszkadza im to, 
+      czy użytkownik mruga, zaciska szczękę, poci się albo przebywa w głośnym otoczeniu pełnym zakłóceń elektromagnetycznych.</p>
+    <h4>Zastosowania</h4>
+    <p>Inwazyjne matryce wewnątrzkorowe otwierają możliwości, które jeszcze niedawno kojarzyły się wyłącznie z literaturą science fiction. 
+      Dzięki bezpośredniemu połączeniu z neuronami pozwalają one na płynne i bardzo precyzyjne sterowanie zaawansowanymi robotycznymi protezami 
+      kończyn - pacjenci potrafią chwytać delikatne przedmioty, pić ze szklanki czy wykonywać złożone ruchy ręką niemal tak naturalnie jak własną dłonią.<br><br>
+      Co więcej, implanty te umożliwiają dwukierunkową komunikację, dzięki czemu sygnał z czujników nacisku umieszczonych w bionicznej dłoni wraca do kory czuciowej 
+      i pozwala użytkownikowi faktycznie odczuwać dotyk. Matryce wewnątrzkorowe dają również osobom z całkowitym paraliżem możliwość szybkiej obsługi komputera 
+      oraz mówienia w czasie rzeczywistym za pośrednictwem syntezatorów mowy, a naukowcy intensywnie rozwijają ich wykorzystanie w terapiach przywracających wzrok u osób niewidomych.</p>
+
+      <h3>Porównanie metod w pigułce</h3>
+
+<table class="tabela-porownanie">
+  <thead>
+    <tr>
+      <th>Cecha</th>
+      <th>EEG-BCI</th>
+      <th>Matryce wewnątrzkorowe</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Inwazyjność</strong></td>
+      <td>Brak (nieinwazyjne)</td>
+      <td>Wysoka (wymaga operacji)</td>
+    </tr>
+    <tr>
+      <td><strong>Jakość sygnału</strong></td>
+      <td>Niska (tłumiony przez czaszkę)</td>
+      <td>Bardzo wysoka (bezpośrednio z neuronów)</td>
+    </tr>
+    <tr>
+      <td><strong>Precyzja sterowania</strong></td>
+      <td>Podstawowa (np. góra/dół, wybór z listy)</td>
+      <td>Bardzo wysoka (płynny ruch wieloosiowy)</td>
+    </tr>
+    <tr>
+      <td><strong>Koszt i dostępność</strong></td>
+      <td>Niski, szeroko dostępne komercyjnie</td>
+      <td>Bardzo wysoki (ok. 400 tys. - 2 mln zł), badania kliniczne</td>
+    </tr>
+    <tr>
+      <td><strong>Ryzyko dla zdrowia</strong></td>
+      <td>Praktycznie zerowe</td>
+      <td>Ryzyko chirurgiczne i biologiczne</td>
+    </tr>
+  </tbody>
+</table>
+
   </main>
 
   <footer>
